@@ -40,7 +40,7 @@ CAUDA = 0.8      # respiro depois do vídeo
 FECHO = 8.5      # fechamento
 
 ALTURA_PASSO = 60
-ALTURA_REGRA = 176
+ALTURA_REGRA = 190
 JANELA_LOG = 540
 
 SETA = ('<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" '
@@ -262,13 +262,13 @@ MODELO = """<!doctype html>
       .titulo { margin-top: 18px; font-size: 66px; font-weight: 800; letter-spacing: -.03em; line-height: 1.02; color: #FFFFFF; }
       .subtitulo { margin-top: 12px; font-size: 27px; color: #BDBDBD; line-height: 1.3; max-width: 900px; }
       .janela { position: absolute; left: 0; top: 160px; width: 960px; height: 576px; overflow: hidden;
-        -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 46px); mask-image: linear-gradient(to bottom, transparent 0, #000 46px); }
+        -webkit-mask-image: linear-gradient(to bottom, transparent 0, transparent 22px, #000 52px); mask-image: linear-gradient(to bottom, transparent 0, transparent 22px, #000 52px); }
       .log { position: absolute; left: 0; top: 36px; width: 960px; }
       .row { width: 960px; }
       .row.passo { height: 60px; display: flex; align-items: center; gap: 12px; font-size: 25px; color: #F2F2F2; }
       .row.passo .seta { color: #3B82F6; display: flex; }
       .row.passo .txt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 900px; }
-      .row.regra { height: 160px; margin: 6px 0 10px; padding: 18px 26px; border-radius: 26px;
+      .row.regra { height: 174px; margin: 6px 0 10px; padding: 18px 26px; border-radius: 26px;
         background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.03));
         border: 1px solid rgba(255,255,255,.13); backdrop-filter: blur(22px);
         box-shadow: inset 0 1px 0 rgba(255,255,255,.10), 0 20px 50px rgba(0,0,0,.25);
@@ -278,7 +278,7 @@ MODELO = """<!doctype html>
         background: linear-gradient(90deg, #3B82F6, #1D4ED8); box-shadow: 0 0 24px rgba(59,130,246,.45);
         padding: 6px 14px; border-radius: 999px; font-variant-numeric: tabular-nums; }
       .row.regra .lbl { font-size: 18px; color: #8B949E; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
-      .row.regra .texto { font-size: 26px; font-weight: 600; line-height: 1.22; color: #F2F2F2; max-width: 900px;
+      .row.regra .texto { font-size: 24px; font-weight: 600; line-height: 1.22; color: #F2F2F2; max-width: 900px;
         overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
       .row.regra .nota { display: flex; align-items: center; gap: 10px; font-size: 21px; color: #6EE7B7; white-space: nowrap; }
       .row.regra .nota span { overflow: hidden; text-overflow: ellipsis; max-width: 860px; }
