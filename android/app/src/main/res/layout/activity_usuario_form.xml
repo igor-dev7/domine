@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cadastro (RF-011) e edição (RF-013) de usuário, com desativação lógica (RF-014) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".usuario.UsuarioFormActivity">
+
+    <include
+        android:id="@+id/topo"
+        layout="@layout/include_topo" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etNome"
+                android:text="@string/us_campo_nome" />
+
+            <EditText
+                android:id="@+id/etNome"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/us_campo_nome_dica"
+                android:inputType="textPersonName|textCapWords"
+                android:maxLength="80" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etEmail"
+                android:paddingTop="18dp"
+                android:text="@string/us_campo_email" />
+
+            <EditText
+                android:id="@+id/etEmail"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/us_campo_email_dica"
+                android:inputType="textEmailAddress"
+                android:maxLength="100" />
+
+            <!-- RN-014: o e-mail do usuário é único -->
+            <TextView
+                style="@style/Texto.Apoio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:drawableStart="@drawable/ic_info"
+                android:drawablePadding="6dp"
+                android:drawableTint="@color/texto_fraco"
+                android:gravity="center_vertical"
+                android:text="@string/us_regra_email"
+                android:textSize="12sp" />
+
+            <!-- Senha temporária: só no cadastro -->
+            <LinearLayout
+                android:id="@+id/llSenha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Texto.Rotulo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:labelFor="@+id/etSenha"
+                    android:paddingTop="18dp"
+                    android:text="@string/us_campo_senha" />
+
+                <EditText
+                    android:id="@+id/etSenha"
+                    style="@style/Campo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/us_campo_senha_dica"
+                    android:inputType="textPassword"
+                    android:maxLength="40" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etTelefone"
+                android:paddingTop="18dp"
+                android:text="@string/us_campo_telefone" />
+
+            <EditText
+                android:id="@+id/etTelefone"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/us_campo_telefone_dica"
+                android:inputType="phone"
+                android:maxLength="15" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etDepartamento"
+                android:paddingTop="18dp"
+                android:text="@string/us_campo_departamento" />
+
+            <EditText
+                android:id="@+id/etDepartamento"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/us_campo_departamento_dica"
+                android:inputType="textCapWords"
+                android:maxLength="60" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="18dp"
+                android:text="@string/us_campo_perfil" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/cgPerfil"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:chipSpacingHorizontal="8dp" />
+
+            <!-- Situação da conta: só na edição -->
+            <LinearLayout
+                android:id="@+id/llSituacao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/Texto.Secao"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="28dp"
+                    android:layout_marginBottom="10dp"
+                    android:text="@string/us_situacao" />
+
+                <LinearLayout
+                    style="@style/Cartao"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/tvSituacao"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="ATIVO" />
+
+                        <TextView
+                            android:id="@+id/tvCriadoEm"
+                            style="@style/Texto.Apoio"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:layout_weight="1"
+                            android:textSize="12sp"
+                            tools:text="Cadastrado em 02/06/2026" />
+                    </LinearLayout>
+
+                    <!-- RN-001 / RN-002: aceite do Termo de Uso -->
+                    <TextView
+                        style="@style/Texto.Rotulo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:paddingBottom="2dp"
+                        android:text="@string/us_termo" />
+
+                    <TextView
+                        android:id="@+id/tvTermo"
+                        style="@style/Texto"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="14sp"
+                        tools:text="Aceito em 02/06/2026 às 09:14:37" />
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btDesativar"
+                    style="@style/Botao.Perigo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="@string/us_desativar"
+                    app:icon="@drawable/ic_usuario_bloqueio" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btReativar"
+                    style="@style/Botao.Secundario"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="@string/us_reativar"
+                    android:visibility="gone"
+                    app:icon="@drawable/ic_check_circulo" />
+
+                <TextView
+                    style="@style/Texto.Apoio"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/us_apoio_desativar"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <View style="@style/Divisor" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btSalvar"
+        style="@style/Botao.Principal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="@string/us_cadastrar"
+        app:icon="@drawable/ic_check" />
+</LinearLayout>

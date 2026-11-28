@@ -1,0 +1,110 @@
+<resources>
+    <string name="app_name">Domine</string>
+
+    <!-- Comuns -->
+    <string name="voltar">Voltar</string>
+    <string name="vazio_titulo">Nada por aqui</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="salvar">Salvar</string>
+    <string name="ver_todos">Ver todos</string>
+    <string name="slogan">Gestão de TI</string>
+    <string name="rodape_expotech">Projeto integrador · ADS · ExpoTech 2026</string>
+
+    <!-- Login -->
+    <string name="login_titulo">Entrar no Domine</string>
+    <string name="login_subtitulo">Chamados, inventário e base de conhecimento da TI em um só lugar.</string>
+    <string name="login_email">E-mail corporativo</string>
+    <string name="login_email_dica">nome@domine.com.br</string>
+    <string name="login_senha">Senha</string>
+    <string name="login_senha_dica">Sua senha</string>
+    <string name="login_entrar">Entrar</string>
+    <string name="login_ou">ou</string>
+    <string name="login_criar_conta">Criar conta</string>
+    <string name="login_demo">Acesso de demonstração</string>
+    <string name="login_demo_admin">Administrador</string>
+    <string name="login_demo_comum">Usuário comum</string>
+
+    <!-- Início -->
+    <string name="inicio_notificacoes">Notificações</string>
+    <string name="inicio_conta">Minha conta</string>
+    <string name="inicio_sla_titulo">Alerta de SLA</string>
+    <string name="inicio_abertos">Abertos</string>
+    <string name="inicio_em_atendimento">Em atendimento</string>
+    <string name="inicio_resolvidos_mes">Resolvidos no mês</string>
+    <string name="inicio_por_prioridade">Fila por prioridade</string>
+    <string name="inicio_por_categoria">Fila por categoria</string>
+    <string name="inicio_top_equipamentos">Equipamentos com mais chamados</string>
+    <string name="inicio_fila_recente">Fila recente</string>
+    <string name="inicio_modulos">Módulos</string>
+    <string name="inicio_fila">Fila recente</string>
+    <string name="inicio_ajuda_titulo">Precisa de ajuda da TI?</string>
+    <string name="inicio_ajuda_texto">Abra um chamado e acompanhe cada passo do atendimento por aqui.</string>
+    <string name="inicio_abrir_chamado">Abrir chamado</string>
+    <string name="inicio_meus_abertos">Em andamento</string>
+    <string name="inicio_aguardando">Aguardando você</string>
+    <string name="inicio_resolvidos">Resolvidos</string>
+    <string name="inicio_meus_recentes">Meus chamados recentes</string>
+    <string name="inicio_sem_chamados">Você ainda não abriu nenhum chamado.</string>
+
+    <!-- Chamados -->
+    <string name="chamados_titulo">Chamados</string>
+    <string name="chamados_meus">Meus chamados</string>
+    <string name="chamados_busca">Buscar por título, número ou pessoa</string>
+    <string name="chamados_aviso_comum">Você vê apenas os chamados que você abriu.</string>
+    <string name="chamados_novo">Novo chamado</string>
+    <string name="chamados_exportar">Exportar lista</string>
+    <string name="chamados_vazio">Nenhum chamado com esses filtros.</string>
+
+    <!-- Novo chamado -->
+    <string name="novo_titulo">Novo chamado</string>
+    <string name="novo_intro">Conte o que está acontecendo. A equipe de TI é avisada assim que você enviar.</string>
+    <string name="novo_campo_titulo">Título</string>
+    <string name="novo_campo_titulo_dica">Ex.: Notebook não liga</string>
+    <string name="novo_campo_descricao">Descrição</string>
+    <string name="novo_campo_descricao_dica">O que aconteceu, desde quando e o que você já tentou</string>
+    <string name="novo_campo_categoria">Categoria</string>
+    <string name="novo_campo_prioridade">Prioridade</string>
+    <string name="novo_campo_equipamento">Equipamento relacionado</string>
+    <string name="novo_sugestoes">Artigos que podem resolver agora</string>
+    <string name="novo_enviar">Abrir chamado</string>
+
+    <!-- Chamado criado -->
+    <string name="criado_texto">A equipe de TI já foi notificada e vai atender pela ordem de prioridade.</string>
+    <string name="criado_resumo">Resumo</string>
+    <string name="criado_sugestoes">Enquanto isso, estes artigos podem ajudar</string>
+    <string name="criado_acompanhar">Acompanhar chamado</string>
+    <string name="criado_inicio">Voltar ao início</string>
+
+    <!-- Detalhe do chamado -->
+    <string name="detalhe_solicitante">Solicitante</string>
+    <string name="detalhe_tecnico">Técnico responsável</string>
+    <string name="detalhe_categoria">Categoria</string>
+    <string name="detalhe_equipamento">Equipamento</string>
+    <string name="detalhe_aberto_em">Aberto em</string>
+    <string name="detalhe_resolvido_em">Resolvido em</string>
+    <string name="detalhe_nao_atribuido">Ainda não atribuído</string>
+    <string name="detalhe_atender">Atender</string>
+    <string name="detalhe_resolver">Resolver</string>
+    <string name="detalhe_aviso_comum">Somente a equipe de TI altera o status e o técnico do chamado. Você acompanha tudo por aqui e pode comentar.</string>
+    <string name="detalhe_avaliar">Como foi o atendimento?</string>
+    <string name="detalhe_comentarios">Comentários</string>
+    <string name="detalhe_sem_comentarios">Nenhum comentário ainda.</string>
+    <string name="detalhe_historico">Histórico</string>
+    <string name="detalhe_comentar_dica">Escreva um comentário…</string>
+    <string name="detalhe_enviar">Enviar comentário</string>
+
+    <!-- Atender chamado -->
+    <string name="atender_tecnico">Técnico responsável</string>
+    <string name="atender_status">Status do atendimento</string>
+    <string name="atender_comentario">Atualização para o solicitante (opcional)</string>
+    <string name="atender_comentario_dica">Ex.: Troquei o cabo de rede, pode testar?</string>
+    <string name="atender_regras">Ao salvar, o técnico escolhido é notificado. Se o status for Resolvido, a data e a hora da resolução ficam registradas e o solicitante é avisado.</string>
+    <string name="atender_salvar">Salvar atendimento</string>
+
+    <!-- Notificações -->
+    <string name="notif_titulo">Notificações</string>
+    <string name="notif_marcar_todas">Marcar todas como lidas</string>
+    <string name="notif_preferencias">Preferências de notificação</string>
+    <string name="notif_vazio">Você não tem notificações.</string>
+    <string name="notif_nova">Nova</string>
+</resources>

@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Detalhe do chamado: dados, ações do administrador, comentários e histórico (UC-06 / UC-07) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".chamado.ChamadoDetalheActivity">
+
+    <include
+        android:id="@+id/topo"
+        layout="@layout/include_topo" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nsvConteudo"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="ABERTO" />
+
+                <TextView
+                    android:id="@+id/tvPrioridade"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    tools:text="CRÍTICA" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvTitulo"
+                style="@style/Texto.TituloTela"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:textSize="21sp"
+                tools:text="Servidor de arquivos fora do ar" />
+
+            <TextView
+                android:id="@+id/tvDescricao"
+                style="@style/Texto.Corpo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                tools:text="O mapeamento da unidade F: caiu para todo o RH." />
+
+            <!-- RN-008: crítico sem atendimento fora do SLA -->
+            <TextView
+                android:id="@+id/tvSla"
+                style="@style/Texto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_alerta"
+                android:drawableStart="@drawable/ic_alerta"
+                android:drawablePadding="10dp"
+                android:drawableTint="@color/vermelho_texto"
+                android:gravity="center_vertical"
+                android:padding="12dp"
+                android:textColor="@color/vermelho_texto"
+                android:textSize="13sp"
+                android:visibility="gone"
+                tools:text="Fora do SLA: crítico sem atendimento há 5 h"
+                tools:visibility="visible" />
+
+            <LinearLayout
+                style="@style/Cartao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:orientation="vertical"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp">
+                <LinearLayout
+                    android:id="@+id/llSolicitante"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="44dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/Texto.Apoio"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="16dp"
+                        android:text="@string/detalhe_solicitante" />
+
+                    <TextView
+                        android:id="@+id/tvSolicitante"
+                        style="@style/Texto"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="end"
+                        android:textSize="14sp" />
+                </LinearLayout>
+                <View style="@style/Divisor" />
+                <LinearLayout
+                    android:id="@+id/llTecnico"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="44dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/Texto.Apoio"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="16dp"
+                        android:text="@string/detalhe_tecnico" />
+
+                    <TextView
+                        android:id="@+id/tvTecnico"
+                        style="@style/Texto"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="end"
+                        android:textSize="14sp" />
+                </LinearLayout>
+                <View style="@style/Divisor" />
+                <LinearLayout
+                    android:id="@+id/llCategoria"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="44dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/Texto.Apoio"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="16dp"
+                        android:text="@string/detalhe_categoria" />
+
+                    <TextView
+                        android:id="@+id/tvCategoria"
+                        style="@style/Texto"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="end"
+                        android:textSize="14sp" />
+                </LinearLayout>
+                <View style="@style/Divisor" />
+                <LinearLayout
+                    android:id="@+id/llEquipamento"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="44dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/Texto.Apoio"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="16dp"
+                        android:text="@string/detalhe_equipamento" />
+
+                    <TextView
+                        android:id="@+id/tvEquipamento"
+                        style="@style/Texto"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="end"
+                        android:textSize="14sp" />
+                </LinearLayout>
+                <View style="@style/Divisor" />
+                <LinearLayout
+                    android:id="@+id/llAberto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="44dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/Texto.Apoio"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="16dp"
+                        android:text="@string/detalhe_aberto_em" />
+
+                    <TextView
+                        android:id="@+id/tvAberto"
+                        style="@style/Texto"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="end"
+                        android:textSize="14sp" />
+                </LinearLayout>
+                <View android:id="@+id/vDivisorResolvido" style="@style/Divisor" />
+                <LinearLayout
+                    android:id="@+id/llResolvido"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="44dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/Texto.Apoio"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="16dp"
+                        android:text="@string/detalhe_resolvido_em" />
+
+                    <TextView
+                        android:id="@+id/tvResolvido"
+                        style="@style/Texto"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="end"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- RN-010: só o administrador atende (status, técnico) -->
+            <LinearLayout
+                android:id="@+id/llAcoesAdmin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="horizontal"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btAtender"
+                    style="@style/Botao.Principal"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/detalhe_atender"
+                    app:icon="@drawable/ic_manutencao" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btResolver"
+                    style="@style/Botao.Secundario"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:text="@string/detalhe_resolver"
+                    app:icon="@drawable/ic_check_circulo" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvAvisoComum"
+                style="@style/Texto.Apoio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_cartao_destaque"
+                android:drawableStart="@drawable/ic_info"
+                android:drawablePadding="10dp"
+                android:drawableTint="@color/azul_texto"
+                android:lineSpacingExtra="2dp"
+                android:padding="12dp"
+                android:text="@string/detalhe_aviso_comum"
+                android:textColor="@color/texto_apoio"
+                android:visibility="gone" />
+
+            <!-- Avaliação do atendimento pelo solicitante -->
+            <LinearLayout
+                android:id="@+id/llAvaliacao"
+                style="@style/Cartao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/Texto.Item"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/detalhe_avaliar" />
+
+                <LinearLayout
+                    android:id="@+id/llEstrelas"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="-8dp"
+                    android:layout_marginTop="6dp"
+                    android:orientation="horizontal" />
+
+                <TextView
+                    android:id="@+id/tvAvaliacao"
+                    style="@style/Texto.Apoio"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    tools:text="Você avaliou com 5 de 5 estrelas." />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvTituloComentarios"
+                style="@style/Texto.Secao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/detalhe_comentarios" />
+
+            <LinearLayout
+                android:id="@+id/llComentarios"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <TextView
+                android:id="@+id/tvSemComentarios"
+                style="@style/Texto.Apoio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="6dp"
+                android:text="@string/detalhe_sem_comentarios"
+                android:visibility="gone" />
+
+            <!-- RN-017: histórico imutável do chamado -->
+            <TextView
+                style="@style/Texto.Secao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:layout_marginBottom="14dp"
+                android:text="@string/detalhe_historico" />
+
+            <LinearLayout
+                android:id="@+id/llHistorico"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <View style="@style/Divisor" />
+
+    <!-- Caixa de comentário fixa no rodapé -->
+    <LinearLayout
+        android:id="@+id/llComentar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <EditText
+            android:id="@+id/etComentario"
+            style="@style/Campo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="@string/detalhe_comentar_dica"
+            android:inputType="textMultiLine|textCapSentences"
+            android:maxLines="4"
+            android:minHeight="48dp" />
+
+        <ImageButton
+            android:id="@+id/btEnviar"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="10dp"
+            android:background="@drawable/bg_avatar"
+            android:contentDescription="@string/detalhe_enviar"
+            android:foreground="@drawable/bg_icone_acao"
+            android:padding="12dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_enviar"
+            app:tint="@color/branco" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Atalho para um módulo no início -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Cartao.Toque"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:orientation="vertical">
+
+    <ImageView
+        android:id="@+id/ivIcone"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/bg_bolha_icone"
+        android:importantForAccessibility="no"
+        android:padding="9dp"
+        app:tint="@color/azul_texto"
+        tools:src="@drawable/ic_chamado" />
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        style="@style/Texto.Item"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:textSize="14sp"
+        tools:text="Equipamentos" />
+
+    <TextView
+        android:id="@+id/tvDetalhe"
+        style="@style/Texto.Apoio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:textSize="12sp"
+        tools:text="20 ativos" />
+</LinearLayout>

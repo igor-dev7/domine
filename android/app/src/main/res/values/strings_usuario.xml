@@ -1,0 +1,30 @@
+<resources>
+    <!-- Lista -->
+    <string name="us_titulo">Usuários</string>
+    <string name="us_busca">Buscar por nome, e-mail ou departamento</string>
+    <string name="us_novo">Novo usuário</string>
+    <string name="us_vazio">Nenhum usuário com esses filtros.</string>
+
+    <!-- Formulário -->
+    <string name="us_form_novo">Novo usuário</string>
+    <string name="us_form_editar">Editar usuário</string>
+    <string name="us_campo_nome">Nome completo</string>
+    <string name="us_campo_nome_dica">Ex.: Ana Costa</string>
+    <string name="us_campo_email">E-mail corporativo</string>
+    <string name="us_campo_email_dica">nome@domine.com.br</string>
+    <string name="us_regra_email">O e-mail é único: não pode repetir o de outro usuário.</string>
+    <string name="us_campo_senha">Senha temporária</string>
+    <string name="us_campo_senha_dica">Mínimo de 6 caracteres</string>
+    <string name="us_campo_telefone">Telefone (opcional)</string>
+    <string name="us_campo_telefone_dica">(11) 99999-9999</string>
+    <string name="us_campo_departamento">Departamento</string>
+    <string name="us_campo_departamento_dica">Ex.: Financeiro</string>
+    <string name="us_campo_perfil">Perfil de acesso</string>
+    <string name="us_cadastrar">Cadastrar usuário</string>
+    <string name="us_salvar">Salvar alterações</string>
+    <string name="us_situacao">Situação da conta</string>
+    <string name="us_termo">Termo de Uso</string>
+    <string name="us_desativar">Desativar usuário</string>
+    <string name="us_reativar">Reativar usuário</string>
+    <string name="us_apoio_desativar">A desativação é lógica: o histórico do usuário é preservado.</string>
+</resources>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paleta do Domine web (frontend/tailwind.config.js + index.css): tema escuro, azul corporativo. -->
+<resources>
+    <!-- Fundo e superfícies -->
+    <color name="fundo">#FF0B0C0F</color>          <!-- canvas (um tom mais profundo para o vidro aparecer) -->
+    <color name="superficie">#FF1A1A1A</color>     <!-- canvas-soft / card -->
+    <color name="superficie_alta">#FF1F1F1F</color><!-- popover / tooltip -->
+    <color name="campo">#FF141414</color>          <!-- fundo de input -->
+    <color name="borda">#FF3D3A39</color>          <!-- hairline -->
+    <color name="borda_suave">#FF2A2827</color>
+
+    <!-- Texto -->
+    <color name="tinta">#FFF2F2F2</color>          <!-- ink -->
+    <color name="tinta_forte">#FFFFFFFF</color>    <!-- ink-strong -->
+    <color name="texto_apoio">#FFBDBDBD</color>    <!-- body -->
+    <color name="texto_fraco">#FF8B949E</color>    <!-- mute -->
+    <color name="branco">#FFFFFFFF</color>
+
+    <!-- Marca: azul #2563EB (cor predominante do charter) -->
+    <color name="primaria">#FF2563EB</color>
+    <color name="primaria_suave">#FF3B82F6</color>
+    <color name="primaria_funda">#FF1D4ED8</color>
+    <color name="primaria_fundo">#262563EB</color>  <!-- 15% -->
+
+    <!-- Semânticas (texto 300 / borda 500 a 40% / fundo 500 a 10%), iguais aos badges do web -->
+    <color name="azul_texto">#FF93C5FD</color>
+    <color name="azul_borda">#663B82F6</color>
+    <color name="azul_fundo">#1A3B82F6</color>
+    <color name="ambar_texto">#FFFCD34D</color>
+    <color name="ambar_borda">#66F59E0B</color>
+    <color name="ambar_fundo">#1AF59E0B</color>
+    <color name="laranja_texto">#FFFDBA74</color>
+    <color name="laranja_borda">#66F97316</color>
+    <color name="laranja_fundo">#1AF97316</color>
+    <color name="verde_texto">#FF6EE7B7</color>
+    <color name="verde_borda">#6610B981</color>
+    <color name="verde_fundo">#1A10B981</color>
+    <color name="vermelho_texto">#FFFCA5A5</color>
+    <color name="vermelho_borda">#80D02F2F</color>
+    <color name="vermelho_fundo">#26D02F2F</color>
+    <color name="perigo">#FFD02F2F</color>          <!-- destructive -->
+    <color name="neutro_texto">#FF8B949E</color>
+    <color name="neutro_borda">#FF3D3A39</color>
+    <color name="neutro_fundo">#FF1A1A1A</color>
+
+    <!-- Vidro: superfícies translúcidas sobre o fundo com brilhos -->
+    <color name="vidro_topo">#1AFFFFFF</color>
+    <color name="vidro_base">#08FFFFFF</color>
+    <color name="vidro">#0FFFFFFF</color>
+    <color name="vidro_borda">#1FFFFFFF</color>
+    <color name="vidro_borda_forte">#33FFFFFF</color>
+    <color name="vidro_barra">#E6121318</color>
+    <color name="azul_ceu">#FF38BDF8</color>
+    <color name="azul_indigo">#FF1E3A8A</color>
+    <color name="branco_80">#CCFFFFFF</color>
+    <color name="branco_60">#99FFFFFF</color>
+
+    <color name="transparente">#00000000</color>
+</resources>

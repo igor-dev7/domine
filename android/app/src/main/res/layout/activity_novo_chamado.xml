@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Abrir chamado (RF-024 / UC-05) com sugestão de artigos (RF-039) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".chamado.NovoChamadoActivity">
+
+    <include
+        android:id="@+id/topo"
+        layout="@layout/include_topo" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                style="@style/Texto.Corpo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="22dp"
+                android:text="@string/novo_intro" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etTitulo"
+                android:text="@string/novo_campo_titulo" />
+
+            <EditText
+                android:id="@+id/etTitulo"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/novo_campo_titulo_dica"
+                android:inputType="textCapSentences"
+                android:maxLength="120" />
+
+            <!-- RF-039: aparece enquanto o usuário digita o título -->
+            <LinearLayout
+                android:id="@+id/llSugestoes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_cartao_destaque"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/Texto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawableStart="@drawable/ic_ideia"
+                    android:drawablePadding="8dp"
+                    android:drawableTint="@color/azul_texto"
+                    android:fontFamily="@font/inter_semibold"
+                    android:gravity="center_vertical"
+                    android:text="@string/novo_sugestoes"
+                    android:textColor="@color/azul_texto"
+                    android:textSize="13sp" />
+
+                <LinearLayout
+                    android:id="@+id/llListaSugestoes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:orientation="vertical" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etDescricao"
+                android:paddingTop="18dp"
+                android:text="@string/novo_campo_descricao" />
+
+            <EditText
+                android:id="@+id/etDescricao"
+                style="@style/Campo.Multilinha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/novo_campo_descricao_dica"
+                android:inputType="textMultiLine|textCapSentences"
+                android:maxLength="1000" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="18dp"
+                android:text="@string/novo_campo_categoria" />
+
+            <TextView
+                android:id="@+id/tvCategoria"
+                style="@style/Campo.Selecao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Hardware" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="18dp"
+                android:text="@string/novo_campo_prioridade" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/cgPrioridade"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:chipSpacingHorizontal="8dp" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="18dp"
+                android:text="@string/novo_campo_equipamento" />
+
+            <TextView
+                android:id="@+id/tvEquipamento"
+                style="@style/Campo.Selecao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="PAT-0001 · Dell Latitude 5440" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <View style="@style/Divisor" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btEnviar"
+        style="@style/Botao.Principal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="@string/novo_enviar"
+        app:icon="@drawable/ic_enviar" />
+</LinearLayout>

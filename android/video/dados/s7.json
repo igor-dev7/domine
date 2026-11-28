@@ -1,0 +1,46 @@
+{
+  "segmento": "s7",
+  "duracao": 26.8,
+  "marcas": [
+    {
+      "t": 0.76,
+      "tipo": "passo",
+      "texto": "Início › Base de conhecimento",
+      "t_bruto": 0.0
+    },
+    {
+      "t": 3.47,
+      "tipo": "passo",
+      "texto": "Abre o artigo mais lido",
+      "t_bruto": 5.59
+    },
+    {
+      "t": 6.18,
+      "tipo": "regra",
+      "rn": "RN-019",
+      "texto": "A consulta de um artigo incrementa as visualizações; o voto útil é contado à parte",
+      "nota": "Abrir o artigo soma uma visualização",
+      "t_bruto": 9.61
+    },
+    {
+      "t": 9.93,
+      "tipo": "passo",
+      "texto": "Sim, foi útil › o voto é contado à parte",
+      "t_bruto": 13.41
+    },
+    {
+      "t": 14.68,
+      "tipo": "passo",
+      "texto": "Abre de novo: +1 visualização, mesmo número de úteis",
+      "t_bruto": 21.22
+    },
+    {
+      "t": 19.96,
+      "tipo": "regra",
+      "rn": "RN-019",
+      "texto": "A consulta de um artigo incrementa as visualizações; o voto útil é contado à parte",
+      "nota": "Um voto útil por pessoa",
+      "t_bruto": 30.89
+    }
+  ]
+}

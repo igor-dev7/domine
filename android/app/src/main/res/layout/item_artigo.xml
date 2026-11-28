@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Card de artigo da base de conhecimento -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Cartao.Toque"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvCategoria"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="REDE" />
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        style="@style/Texto.Item"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:maxLines="2"
+        android:ellipsize="end"
+        tools:text="VPN corporativa: instalação e troubleshooting" />
+
+    <TextView
+        android:id="@+id/tvResumo"
+        style="@style/Texto.Apoio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:ellipsize="end"
+        android:lineSpacingExtra="2dp"
+        android:maxLines="2"
+        tools:text="Como instalar o cliente VPN e resolver os erros mais comuns." />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_visualizacao"
+            app:tint="@color/texto_fraco" />
+
+        <TextView
+            android:id="@+id/tvVisualizacoes"
+            style="@style/Texto.Apoio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:fontFeatureSettings="tnum"
+            android:textSize="12sp"
+            tools:text="176 visualizações" />
+
+        <ImageView
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginStart="16dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_util"
+            app:tint="@color/texto_fraco" />
+
+        <TextView
+            android:id="@+id/tvUteis"
+            style="@style/Texto.Apoio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:fontFeatureSettings="tnum"
+            android:textSize="12sp"
+            tools:text="38 acharam útil" />
+    </LinearLayout>
+</LinearLayout>

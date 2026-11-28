@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Autocadastro: só conclui com o aceite do Termo de Uso (RN-001) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".acesso.CadastroActivity">
+
+    <include
+        android:id="@+id/topo"
+        layout="@layout/include_topo" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                style="@style/Texto.TituloTela"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/cad_titulo" />
+
+            <TextView
+                style="@style/Texto.Corpo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="22dp"
+                android:text="@string/cad_subtitulo" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etNome"
+                android:text="@string/cad_nome" />
+
+            <EditText
+                android:id="@+id/etNome"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/cad_nome_dica"
+                android:inputType="textPersonName|textCapWords" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etEmail"
+                android:paddingTop="18dp"
+                android:text="@string/cad_email" />
+
+            <EditText
+                android:id="@+id/etEmail"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/cad_email_dica"
+                android:inputType="textEmailAddress" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etDepartamento"
+                android:paddingTop="18dp"
+                android:text="@string/cad_departamento" />
+
+            <EditText
+                android:id="@+id/etDepartamento"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/cad_departamento_dica"
+                android:inputType="textCapWords" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etSenha"
+                android:paddingTop="18dp"
+                android:text="@string/cad_senha" />
+
+            <EditText
+                android:id="@+id/etSenha"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/cad_senha_dica"
+                android:inputType="textPassword" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etConfirmar"
+                android:paddingTop="18dp"
+                android:text="@string/cad_confirmar" />
+
+            <EditText
+                android:id="@+id/etConfirmar"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/cad_confirmar_dica"
+                android:imeOptions="actionDone"
+                android:inputType="textPassword" />
+
+            <TextView
+                style="@style/Texto.Secao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:layout_marginBottom="10dp"
+                android:text="@string/cad_termo_secao" />
+
+            <LinearLayout
+                style="@style/Cartao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <com.google.android.material.checkbox.MaterialCheckBox
+                    android:id="@+id/cbTermo"
+                    style="@style/Texto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="-6dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:text="@string/cad_termo_aceite" />
+
+                <TextView
+                    style="@style/Texto.Apoio"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:lineSpacingExtra="2dp"
+                    android:text="@string/cad_termo_explicacao" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btLerTermo"
+                    style="@style/Botao.Texto"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="-12dp"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/cad_ler_termo"
+                    app:icon="@drawable/ic_termo" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <View style="@style/Divisor" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btCriar"
+        style="@style/Botao.Principal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:text="@string/cad_criar"
+        app:icon="@drawable/ic_usuario_add" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btJaTenho"
+        style="@style/Botao.Texto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="8dp"
+        android:text="@string/cad_ja_tenho" />
+</LinearLayout>

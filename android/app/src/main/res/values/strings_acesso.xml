@@ -1,0 +1,33 @@
+<resources>
+    <!-- Cadastro (RN-001, RN-002, RN-014) -->
+    <string name="cad_titulo_topo">Criar conta</string>
+    <string name="cad_titulo">Crie sua conta no Domine</string>
+    <string name="cad_subtitulo">Com a conta você abre chamados, acompanha o atendimento e consulta a base de conhecimento.</string>
+    <string name="cad_nome">Nome completo</string>
+    <string name="cad_nome_dica">Ex.: Ana Paula Ribeiro</string>
+    <string name="cad_email">E-mail corporativo</string>
+    <string name="cad_email_dica">nome@domine.com.br</string>
+    <string name="cad_departamento">Departamento</string>
+    <string name="cad_departamento_dica">Ex.: Financeiro</string>
+    <string name="cad_senha">Senha</string>
+    <string name="cad_senha_dica">Mínimo de 6 caracteres</string>
+    <string name="cad_confirmar">Confirmar senha</string>
+    <string name="cad_confirmar_dica">Repita a senha</string>
+    <string name="cad_termo_secao">Termo de Uso</string>
+    <string name="cad_termo_aceite">Li e aceito o Termo de Uso</string>
+    <string name="cad_termo_explicacao">O cadastro só é concluído com o aceite do termo. A data e a hora do aceite ficam registradas na sua conta.</string>
+    <string name="cad_ler_termo">Ler o Termo de Uso</string>
+    <string name="cad_criar">Criar conta</string>
+    <string name="cad_ja_tenho">Já tenho conta, quero entrar</string>
+
+    <!-- Termo de Uso -->
+    <string name="termo_titulo_topo">Termo de Uso</string>
+    <string name="termo_titulo">Termo de Uso do Domine</string>
+    <string name="termo_versao">Versão 2.0 · vigente desde 01/03/2026</string>
+    <string name="termo_intro">Leia com atenção. Ao aceitar, você concorda com as regras abaixo para usar o sistema de gestão de TI da empresa.</string>
+    <string name="termo_aceitar">Aceitar termo</string>
+    <string name="termo_aceitar_continuar">Aceitar e continuar</string>
+    <string name="termo_voltar">Voltar</string>
+    <string name="termo_recusar">Recusar e sair</string>
+    <string name="termo_primeiro_acesso">Este é o seu primeiro acesso. Para continuar, aceite o Termo de Uso.</string>
+</resources>

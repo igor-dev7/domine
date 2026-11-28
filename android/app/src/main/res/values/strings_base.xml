@@ -1,0 +1,34 @@
+<resources>
+    <!-- Base de conhecimento -->
+    <string name="base_titulo">Base de conhecimento</string>
+    <string name="base_intro">Tutoriais da TI para resolver problemas comuns antes de abrir um chamado.</string>
+    <string name="base_busca">Buscar por título ou assunto</string>
+    <string name="base_vazio">Nenhum artigo encontrado com esses filtros.</string>
+    <string name="base_novo">Novo artigo</string>
+
+    <!-- Artigo -->
+    <string name="base_artigo_titulo">Artigo</string>
+    <string name="base_editar">Editar artigo</string>
+    <string name="base_excluir">Excluir artigo</string>
+    <string name="base_visualizacoes">visualizações</string>
+    <string name="base_uteis">acharam útil</string>
+    <string name="base_util_titulo">Este artigo foi útil?</string>
+    <string name="base_util_texto">Seu voto é contado à parte das visualizações e ajuda a TI a manter a base em dia.</string>
+    <string name="base_util_sim">Sim, foi útil</string>
+    <string name="base_util_obrigado">Obrigado! Seu voto foi contado.</string>
+    <string name="base_abrir_chamado">Não resolveu? Abrir chamado</string>
+
+    <!-- Formulário de artigo -->
+    <string name="base_form_novo">Novo artigo</string>
+    <string name="base_form_editar">Editar artigo</string>
+    <string name="base_form_intro">O artigo fica disponível para todos os usuários assim que for publicado.</string>
+    <string name="base_form_titulo">Título</string>
+    <string name="base_form_titulo_dica">Ex.: Como configurar a VPN</string>
+    <string name="base_form_categoria">Categoria</string>
+    <string name="base_form_resumo">Resumo</string>
+    <string name="base_form_resumo_dica">Uma ou duas frases sobre o que o artigo resolve</string>
+    <string name="base_form_conteudo">Conteúdo</string>
+    <string name="base_form_conteudo_dica">Passo a passo da solução</string>
+    <string name="base_form_publicar">Publicar artigo</string>
+    <string name="base_form_salvar">Salvar alterações</string>
+</resources>

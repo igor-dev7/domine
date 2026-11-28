@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Minha conta: cabeçalho do usuário e atalhos de configuração (UC-02, UC-03, UC-11) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".conta.ContaActivity">
+
+    <include
+        android:id="@+id/topo"
+        layout="@layout/include_topo" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="28dp">
+
+            <!-- Cabeçalho do usuário -->
+            <LinearLayout
+                style="@style/Cartao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingTop="24dp"
+                android:paddingBottom="22dp">
+
+                <TextView
+                    android:id="@+id/tvAvatar"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:background="@drawable/bg_avatar"
+                    android:fontFamily="@font/inter_semibold"
+                    android:gravity="center"
+                    android:textColor="@color/branco"
+                    android:textSize="26sp"
+                    tools:text="MS" />
+
+                <TextView
+                    android:id="@+id/tvNome"
+                    style="@style/Texto.Subtitulo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:textSize="19sp"
+                    tools:text="Marina Silva" />
+
+                <TextView
+                    android:id="@+id/tvEmail"
+                    style="@style/Texto.Apoio"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textSize="14sp"
+                    tools:text="marina@domine.com.br" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tvPerfil"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:text="USUÁRIO COMUM" />
+
+                    <TextView
+                        android:id="@+id/tvDepartamento"
+                        style="@style/Texto.Apoio"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:drawableStart="@drawable/ic_departamento"
+                        android:drawablePadding="6dp"
+                        android:drawableTint="@color/texto_fraco"
+                        android:gravity="center_vertical"
+                        tools:text="Financeiro" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                style="@style/Texto.Secao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="26dp"
+                android:layout_marginBottom="10dp"
+                android:text="@string/conta_secao_conta" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_cartao"
+                android:orientation="vertical"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp">
+
+                <include
+                    android:id="@+id/mPerfil"
+                    layout="@layout/item_menu_conta" />
+
+                <View
+                    style="@style/Divisor"
+                    android:layout_marginStart="70dp" />
+
+                <include
+                    android:id="@+id/mSeguranca"
+                    layout="@layout/item_menu_conta" />
+
+                <View
+                    style="@style/Divisor"
+                    android:layout_marginStart="70dp" />
+
+                <include
+                    android:id="@+id/mNotificacoes"
+                    layout="@layout/item_menu_conta" />
+
+                <View
+                    style="@style/Divisor"
+                    android:layout_marginStart="70dp" />
+
+                <include
+                    android:id="@+id/mPrivacidade"
+                    layout="@layout/item_menu_conta" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Texto.Secao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="26dp"
+                android:layout_marginBottom="10dp"
+                android:text="@string/conta_secao_sistema" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_cartao"
+                android:orientation="vertical"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp">
+
+                <include
+                    android:id="@+id/mRegras"
+                    layout="@layout/item_menu_conta" />
+
+                <View
+                    style="@style/Divisor"
+                    android:layout_marginStart="70dp" />
+
+                <include
+                    android:id="@+id/mSair"
+                    layout="@layout/item_menu_conta" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include
+        android:id="@+id/nav"
+        layout="@layout/include_nav" />
+</LinearLayout>

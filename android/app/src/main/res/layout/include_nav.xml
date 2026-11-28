@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Barra de navegação flutuante (pílula de vidro) + botão de novo chamado -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="14dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="66dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_nav"
+        android:elevation="12dp"
+        android:orientation="horizontal"
+        android:padding="6dp">
+
+        <include
+            android:id="@+id/navInicio"
+            layout="@layout/item_nav" />
+
+        <include
+            android:id="@+id/navChamados"
+            layout="@layout/item_nav" />
+
+        <include
+            android:id="@+id/navBase"
+            layout="@layout/item_nav" />
+
+        <include
+            android:id="@+id/navConta"
+            layout="@layout/item_nav" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/navNovo"
+        android:layout_width="62dp"
+        android:layout_height="62dp"
+        android:layout_marginStart="10dp"
+        android:background="@drawable/bg_nav_botao"
+        android:contentDescription="@string/chamados_novo"
+        android:elevation="12dp"
+        android:padding="18dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_mais"
+        app:tint="@color/branco" />
+</LinearLayout>

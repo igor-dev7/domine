@@ -1,0 +1,390 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema escuro do Domine (o web é sempre escuro): canvas #101010 e azul #2563EB -->
+    <style name="Base.Theme.Domine" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/primaria</item>
+        <item name="colorOnPrimary">@color/branco</item>
+        <item name="colorPrimaryContainer">@color/primaria_funda</item>
+        <item name="colorOnPrimaryContainer">@color/branco</item>
+        <item name="colorSecondary">@color/primaria_suave</item>
+        <item name="colorOnSecondary">@color/branco</item>
+        <item name="colorSecondaryContainer">@color/primaria_fundo</item>
+        <item name="colorOnSecondaryContainer">@color/azul_texto</item>
+        <item name="colorTertiary">@color/primaria_suave</item>
+        <item name="colorError">@color/perigo</item>
+        <item name="colorOnError">@color/branco</item>
+        <item name="android:colorBackground">@color/fundo</item>
+        <item name="colorOnBackground">@color/tinta</item>
+        <item name="colorSurface">@color/superficie</item>
+        <item name="colorOnSurface">@color/tinta</item>
+        <item name="colorSurfaceVariant">@color/superficie_alta</item>
+        <item name="colorOnSurfaceVariant">@color/texto_apoio</item>
+        <item name="colorOutline">@color/borda</item>
+        <item name="colorOutlineVariant">@color/borda_suave</item>
+        <item name="colorSurfaceInverse">@color/tinta</item>
+        <item name="colorOnSurfaceInverse">@color/fundo</item>
+        <item name="colorPrimaryInverse">@color/primaria_funda</item>
+        <item name="colorSurfaceContainerLowest">@color/fundo</item>
+        <item name="colorSurfaceContainerLow">@color/superficie</item>
+        <item name="colorSurfaceContainer">@color/superficie</item>
+        <item name="colorSurfaceContainerHigh">@color/superficie_alta</item>
+        <item name="colorSurfaceContainerHighest">@color/superficie_alta</item>
+
+        <item name="android:windowBackground">@drawable/bg_tela</item>
+        <item name="android:statusBarColor">@color/transparente</item>
+        <item name="android:navigationBarColor">@color/transparente</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+        <item name="android:textColorPrimary">@color/tinta</item>
+        <item name="android:textColorSecondary">@color/texto_apoio</item>
+        <item name="android:textColorHint">@color/texto_fraco</item>
+        <item name="android:textColorHighlight">#662563EB</item>
+        <item name="colorControlActivated">@color/primaria_suave</item>
+        <item name="colorControlNormal">@color/texto_fraco</item>
+
+        <!-- Inter em todo o app, inclusive nos componentes Material -->
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Domine.Headline</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Domine.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.Domine.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.Domine.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Domine.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Domine.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Domine.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Domine.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Domine.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.Domine.LabelSmall</item>
+
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Domine.Dialogo</item>
+        <item name="chipStyle">@style/Chip.Filtro</item>
+        <item name="snackbarStyle">@style/Widget.Domine.Snackbar</item>
+    </style>
+
+    <!-- Aviso flutuante arredondado -->
+    <style name="Widget.Domine.Snackbar" parent="Widget.Material3.Snackbar">
+        <item name="shapeAppearance">@style/Forma.Aviso</item>
+        <item name="android:layout_margin">16dp</item>
+    </style>
+
+    <style name="Forma.Aviso" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">18dp</item>
+    </style>
+
+    <style name="Theme.Domine" parent="Base.Theme.Domine" />
+
+    <!-- Splash: o símbolo já aparece enquanto o processo sobe -->
+    <style name="Theme.Domine.Splash" parent="Theme.Domine">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+    </style>
+
+    <!-- ===== Diálogos ===== -->
+    <style name="ThemeOverlay.Domine.Dialogo" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/azul_texto</item>
+        <item name="colorSurface">#FF17181C</item>
+        <item name="colorSurfaceContainerHigh">#FF17181C</item>
+        <item name="colorOnSurface">@color/tinta</item>
+        <item name="colorOnSurfaceVariant">@color/texto_apoio</item>
+        <item name="shapeAppearanceOverlay">@style/Forma.Dialogo</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/Dialogo.Titulo</item>
+        <item name="materialAlertDialogBodyTextStyle">@style/Dialogo.Corpo</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Dialogo.Botao</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Dialogo.Botao.Neutro</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Dialogo.Botao.Neutro</item>
+    </style>
+
+    <style name="Forma.Dialogo" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <style name="Dialogo.Titulo" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:textAppearance">@style/TextAppearance.Domine.TitleLarge</item>
+        <item name="android:textColor">@color/tinta</item>
+    </style>
+
+    <style name="Dialogo.Corpo" parent="MaterialAlertDialog.Material3.Body.Text">
+        <item name="android:textAppearance">@style/TextAppearance.Domine.BodyMedium</item>
+        <item name="android:textColor">@color/texto_apoio</item>
+    </style>
+
+    <style name="Dialogo.Botao" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/azul_texto</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Dialogo.Botao.Neutro">
+        <item name="android:textColor">@color/texto_apoio</item>
+    </style>
+
+    <!-- ===== Escala tipográfica (Inter) ===== -->
+    <style name="TextAppearance.Domine.Headline" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+    </style>
+
+    <style name="TextAppearance.Domine.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+    </style>
+
+    <style name="TextAppearance.Domine.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+    </style>
+
+    <style name="TextAppearance.Domine.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="TextAppearance.Domine.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Domine.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Domine.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+    </style>
+
+    <style name="TextAppearance.Domine.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.Domine.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="TextAppearance.Domine.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <!-- ===== Textos das telas ===== -->
+    <style name="Texto" parent="">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Texto.TituloTela">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:letterSpacing">-0.03</item>
+        <item name="android:textColor">@color/tinta_forte</item>
+    </style>
+
+    <style name="Texto.TituloTopo">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <style name="Texto.Subtitulo">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+
+    <!-- Rótulo de seção em caixa alta (eyebrow do web) -->
+    <style name="Texto.Secao">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textColor">@color/texto_fraco</item>
+    </style>
+
+    <style name="Texto.Corpo">
+        <item name="android:textColor">@color/texto_apoio</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+
+    <style name="Texto.Item">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textColor">@color/tinta</item>
+    </style>
+
+    <style name="Texto.Apoio">
+        <item name="android:textColor">@color/texto_fraco</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="Texto.Rotulo">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textColor">@color/texto_apoio</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:paddingBottom">7dp</item>
+    </style>
+
+    <style name="Texto.Numero">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:letterSpacing">-0.03</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:textColor">@color/tinta_forte</item>
+    </style>
+
+    <style name="Texto.Erro">
+        <item name="android:textColor">@color/vermelho_texto</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:paddingTop">6dp</item>
+    </style>
+
+    <style name="Texto.Link">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textColor">@color/azul_texto</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- ===== Campos ===== -->
+    <style name="Campo" parent="">
+        <item name="android:background">@drawable/bg_campo</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:textColorHint">@color/texto_fraco</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:importantForAutofill">no</item>
+    </style>
+
+    <style name="Campo.Multilinha">
+        <item name="android:minHeight">120dp</item>
+        <item name="android:gravity">top|start</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+    </style>
+
+    <!-- Campo que abre uma lista de opções ao tocar -->
+    <style name="Campo.Selecao">
+        <item name="android:background">@drawable/bg_selecao</item>
+        <item name="android:drawableEnd">@drawable/ic_seta_baixo</item>
+        <item name="android:drawableTint">@color/texto_fraco</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <!-- ===== Botões ===== -->
+    <style name="Botao.Principal" parent="Widget.Material3.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textAppearance">@style/TextAppearance.Domine.LabelLarge</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:background">@drawable/bg_botao_principal</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="iconTint">@color/branco</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconSize">20dp</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Botao.Secundario" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textAppearance">@style/TextAppearance.Domine.LabelLarge</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:background">@drawable/bg_botao_vidro</item>
+        <item name="backgroundTint">@null</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="android:textColor">@color/tinta</item>
+        <item name="iconTint">@color/tinta</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconSize">20dp</item>
+        <item name="rippleColor">#33FFFFFF</item>
+    </style>
+
+    <style name="Botao.Perigo" parent="Botao.Secundario">
+        <item name="android:background">@drawable/bg_botao_perigo</item>
+        <item name="android:textColor">@color/vermelho_texto</item>
+        <item name="iconTint">@color/vermelho_texto</item>
+        <item name="rippleColor">#33D02F2F</item>
+    </style>
+
+    <style name="Botao.Texto" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textAppearance">@style/TextAppearance.Domine.LabelLarge</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:textColor">@color/azul_texto</item>
+        <item name="iconTint">@color/azul_texto</item>
+        <item name="cornerRadius">10dp</item>
+    </style>
+
+    <!-- Botão de ícone do topo -->
+    <style name="Botao.Icone" parent="">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:background">@drawable/bg_icone_acao</item>
+        <item name="android:padding">11dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="tint">@color/tinta</item>
+    </style>
+
+    <style name="Botao.Flutuante" parent="Widget.Material3.ExtendedFloatingActionButton.Icon.Primary">
+        <item name="backgroundTint">@color/primaria</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="iconTint">@color/branco</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textAppearance">@style/TextAppearance.Domine.LabelLarge</item>
+        <item name="shapeAppearanceOverlay">@style/Forma.Flutuante</item>
+    </style>
+
+    <style name="Forma.Flutuante" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- ===== Chips de filtro ===== -->
+    <style name="Chip.Filtro" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_fundo</item>
+        <item name="chipStrokeColor">@color/chip_borda</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/chip_texto</item>
+        <item name="android:textAppearance">@style/TextAppearance.Domine.LabelLarge</item>
+        <item name="android:textSize">13sp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipCornerRadius">19dp</item>
+        <item name="chipMinHeight">38dp</item>
+        <item name="ensureMinTouchTargetSize">false</item>
+    </style>
+
+    <!-- ===== Cards ===== -->
+    <style name="Cartao" parent="">
+        <item name="android:background">@drawable/bg_cartao</item>
+        <item name="android:padding">18dp</item>
+    </style>
+
+    <style name="Cartao.Toque">
+        <item name="android:background">@drawable/bg_cartao_toque</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Divisor" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">#14FFFFFF</item>
+    </style>
+</resources>
