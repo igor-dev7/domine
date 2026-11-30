@@ -11,7 +11,9 @@
     android:paddingEnd="16dp"
     android:paddingBottom="14dp">
 
-    <LinearLayout
+    <!-- Vidro fosco: desfoca o que passa por trás (Android 12+) e desenha o indicador da aba -->
+    <br.com.domine.app.ui.VidroView
+        android:id="@+id/navVidro"
         android:layout_width="0dp"
         android:layout_height="66dp"
         android:layout_weight="1"
@@ -35,7 +37,7 @@
         <include
             android:id="@+id/navConta"
             layout="@layout/item_nav" />
-    </LinearLayout>
+    </br.com.domine.app.ui.VidroView>
 
     <ImageButton
         android:id="@+id/navNovo"

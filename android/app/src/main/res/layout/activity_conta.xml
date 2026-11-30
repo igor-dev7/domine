@@ -1,21 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Minha conta: cabeçalho do usuário e atalhos de configuração (UC-02, UC-03, UC-11) -->
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
     tools:context=".conta.ContaActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
 
     <include
         android:id="@+id/topo"
         layout="@layout/include_topo" />
 
+    <!-- O conteúdo passa por baixo da barra de vidro -->
     <androidx.core.widget.NestedScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1">
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="84dp"
+        android:scrollbars="none">
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -167,7 +175,9 @@
             </LinearLayout>
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+
     <include
         android:id="@+id/nav"
         layout="@layout/include_nav" />
-</LinearLayout>
+</FrameLayout>
