@@ -54,7 +54,6 @@ class InicioActivity : TelaLogada() {
 
         binding.btNotificacoes.setOnClickListener { abrir<NotificacoesActivity>() }
         binding.tvAvatar.setOnClickListener { abrir<ContaActivity>() }
-        binding.tvPerfil.setOnClickListener { abrir<ContaActivity>() }
         binding.btVerLista.setOnClickListener { abrir<ChamadosActivity>() }
         binding.llAdmin.visivel(usuario.isAdmin)
         binding.llModulosAdmin.visivel(usuario.isAdmin)
@@ -80,7 +79,6 @@ class InicioActivity : TelaLogada() {
         val hoje = LocalDate.now().format(DateTimeFormatter.ofPattern("EEEE, d 'de' MMMM", Locale.forLanguageTag("pt-BR")))
         binding.tvData.text = hoje
         binding.tvSaudacao.text = "Olá, ${usuario.primeiroNome}"
-        binding.tvPerfil.text = listOfNotNull(usuario.perfil.rotulo, usuario.departamento).joinToString(" · ")
         binding.tvAvatar.avatar(usuario.nome)
         val naoLidas = Repositorio.naoLidas(usuario)
         binding.tvContador.text = if (naoLidas > 9) "9+" else naoLidas.toString()

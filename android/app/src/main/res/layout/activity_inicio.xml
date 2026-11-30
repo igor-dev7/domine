@@ -20,7 +20,7 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-            <!-- Cabeçalho: avatar, pílula do perfil e sino -->
+            <!-- Cabeçalho: avatar e sino -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="64dp"
@@ -44,28 +44,10 @@
                     android:textSize="15sp"
                     tools:text="AD" />
 
-                <FrameLayout
+                <Space
                     android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1">
-
-                    <TextView
-                        android:id="@+id/tvPerfil"
-                        style="@style/Texto"
-                        android:layout_width="wrap_content"
-                        android:layout_height="40dp"
-                        android:layout_gravity="center"
-                        android:background="@drawable/bg_pilula"
-                        android:drawableEnd="@drawable/ic_seta_baixo"
-                        android:drawablePadding="6dp"
-                        android:drawableTint="@color/texto_apoio"
-                        android:fontFamily="@font/inter_medium"
-                        android:gravity="center"
-                        android:paddingStart="16dp"
-                        android:paddingEnd="12dp"
-                        android:textSize="14sp"
-                        tools:text="Administrador · TI" />
-                </FrameLayout>
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
 
                 <FrameLayout
                     android:layout_width="48dp"
