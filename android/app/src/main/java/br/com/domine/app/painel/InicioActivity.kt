@@ -1,5 +1,6 @@
 package br.com.domine.app.painel
 
+import android.content.res.ColorStateList
 import android.os.Bundle
 import android.widget.ImageView
 import android.widget.LinearLayout
@@ -58,12 +59,19 @@ class InicioActivity : TelaLogada() {
         binding.llAdmin.visivel(usuario.isAdmin)
         binding.llModulosAdmin.visivel(usuario.isAdmin)
 
-        binding.destaque1.root.setBackgroundResource(R.drawable.bg_destaque_azul)
-        binding.destaque2.root.setBackgroundResource(R.drawable.bg_destaque_ambar)
-        binding.destaque3.root.setBackgroundResource(R.drawable.bg_destaque_verde)
+        pintarDestaque(binding.destaque1, R.drawable.bg_destaque_azul, R.color.azul_texto)
+        pintarDestaque(binding.destaque2, R.drawable.bg_destaque_ambar, R.color.ambar_texto)
+        pintarDestaque(binding.destaque3, R.drawable.bg_destaque_verde, R.color.verde_texto)
         prepararPontos()
 
         if (usuario.isAdmin) prepararAdmin() else prepararComum()
+    }
+
+    /** O card fica escuro; a cor do indicador aparece só no rótulo, na seta e no brilho do canto. */
+    private fun pintarDestaque(card: ItemDestaqueBinding, fundo: Int, cor: Int) {
+        card.root.setBackgroundResource(fundo)
+        card.tvDestaqueRotulo.setTextColor(getColor(cor))
+        card.ivDestaqueSeta.imageTintList = ColorStateList.valueOf(getColor(cor))
     }
 
     override fun aoRetomar() {

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Fundo de todas as telas: canvas escuro com brilhos azuis difusos (dão profundidade ao vidro) -->
+<!-- Fundo de todas as telas: canvas escuro, malha de pontos discreta no topo e um único brilho azul fraco -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item>
         <shape android:shape="rectangle">
@@ -7,35 +7,29 @@
         </shape>
     </item>
     <item>
+        <bitmap
+            android:src="@drawable/grade_tile"
+            android:tileMode="repeat" />
+    </item>
+    <!-- A malha some ao descer a tela: o conteúdo fica sobre o fundo liso -->
+    <item>
         <shape android:shape="rectangle">
             <gradient
-                android:centerX="0.9"
-                android:centerY="0.04"
-                android:endColor="#00000000"
-                android:gradientRadius="75%p"
-                android:startColor="#402563EB"
-                android:type="radial" />
+                android:angle="270"
+                android:centerColor="#D90B0C0F"
+                android:centerY="0.32"
+                android:endColor="#FF0B0C0F"
+                android:startColor="#330B0C0F" />
         </shape>
     </item>
     <item>
         <shape android:shape="rectangle">
             <gradient
-                android:centerX="0.05"
-                android:centerY="0.62"
+                android:centerX="0.85"
+                android:centerY="0.0"
                 android:endColor="#00000000"
-                android:gradientRadius="60%p"
-                android:startColor="#1A38BDF8"
-                android:type="radial" />
-        </shape>
-    </item>
-    <item>
-        <shape android:shape="rectangle">
-            <gradient
-                android:centerX="0.75"
-                android:centerY="1.0"
-                android:endColor="#00000000"
-                android:gradientRadius="55%p"
-                android:startColor="#261D4ED8"
+                android:gradientRadius="70%p"
+                android:startColor="#142563EB"
                 android:type="radial" />
         </shape>
     </item>
