@@ -96,6 +96,6 @@ src/
 
 ## App Android
 
-A branch [`feat/app-android`](https://github.com/igor-dev7/domine/tree/feat/app-android) traz uma
+O repositório [`igor-dev7/domine-android`](https://github.com/igor-dev7/domine-android) traz uma
 versão Android nativa (Kotlin, XML + ViewBinding, Material 3) com as mesmas telas e as 20 regras de
 negócio do projeto, rodando offline com os dados de demonstração do `DataSeeder`.
