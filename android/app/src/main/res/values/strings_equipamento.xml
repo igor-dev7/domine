@@ -1,0 +1,50 @@
+<resources>
+    <!-- Lista -->
+    <string name="eq_titulo">Equipamentos</string>
+    <string name="eq_meus_titulo">Meus equipamentos</string>
+    <string name="eq_busca">Buscar por patrimônio, modelo, local ou pessoa</string>
+    <string name="eq_aviso_meus">Equipamentos sob a sua responsabilidade. Algum com problema? Abra um chamado direto dele.</string>
+    <string name="eq_novo">Novo equipamento</string>
+    <string name="eq_vazio">Nenhum equipamento com esses filtros.</string>
+    <string name="eq_vazio_meus">Nenhum equipamento está sob a sua responsabilidade.</string>
+    <string name="eq_abrir_chamado">Abrir chamado</string>
+    <string name="eq_foto">Foto do equipamento</string>
+
+    <!-- Formulário -->
+    <string name="eq_form_novo">Novo equipamento</string>
+    <string name="eq_form_editar">Editar equipamento</string>
+    <string name="eq_campo_patrimonio">Número de patrimônio</string>
+    <string name="eq_campo_patrimonio_dica">Ex.: PAT-0021</string>
+    <string name="eq_regra_patrimonio">O patrimônio é único: não pode repetir o de outro equipamento.</string>
+    <string name="eq_campo_tipo">Tipo</string>
+    <string name="eq_campo_marca">Marca</string>
+    <string name="eq_campo_marca_dica">Ex.: Dell</string>
+    <string name="eq_campo_modelo">Modelo</string>
+    <string name="eq_campo_modelo_dica">Ex.: Latitude 5440</string>
+    <string name="eq_campo_serie">Número de série (opcional)</string>
+    <string name="eq_campo_serie_dica">Ex.: BR-NB-0021</string>
+    <string name="eq_campo_local">Localização</string>
+    <string name="eq_campo_local_dica">Ex.: Sala 201 - Financeiro</string>
+    <string name="eq_campo_status">Status inicial</string>
+    <string name="eq_campo_responsavel">Responsável</string>
+    <string name="eq_campo_aquisicao">Data de aquisição (opcional)</string>
+    <string name="eq_campo_aquisicao_dica">dd/mm/aaaa</string>
+    <string name="eq_campo_obs">Observações (opcional)</string>
+    <string name="eq_campo_obs_dica">Ex.: Garantia até 2027</string>
+    <string name="eq_cadastrar">Cadastrar equipamento</string>
+    <string name="eq_salvar">Salvar alterações</string>
+
+    <!-- Detalhe -->
+    <string name="eq_editar">Editar equipamento</string>
+    <string name="eq_dados">Dados do equipamento</string>
+    <string name="eq_responsavel">Responsável</string>
+    <string name="eq_sem_responsavel">Sem responsável</string>
+    <string name="eq_acoes">Ações do administrador</string>
+    <string name="eq_alterar_status">Alterar status</string>
+    <string name="eq_definir_responsavel">Responsável</string>
+    <string name="eq_dar_baixa">Dar baixa</string>
+    <string name="eq_regra_baixa">Dar baixa remove o responsável e define o status como Baixado. O histórico continua registrado.</string>
+    <string name="eq_chamados">Chamados vinculados</string>
+    <string name="eq_sem_chamados">Nenhum chamado vinculado a este equipamento.</string>
+    <string name="eq_historico">Histórico do equipamento</string>
+</resources>

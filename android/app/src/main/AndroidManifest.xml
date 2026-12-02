@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Domine">
+
+        <!-- ===== Acesso ===== -->
+        <!-- Tela de carregamento: é por onde o app abre -->
+        <activity
+            android:name=".acesso.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Domine.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".acesso.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- RN-001 e RN-002: cadastro com aceite obrigatório do Termo de Uso -->
+        <activity
+            android:name=".acesso.CadastroActivity"
+            android:exported="false"
+            android:parentActivityName=".acesso.LoginActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".acesso.TermoUsoActivity"
+            android:exported="false"
+            android:parentActivityName=".acesso.CadastroActivity" />
+
+        <!-- ===== Painel ===== -->
+        <!-- Início: painel do administrador ou resumo do usuário comum -->
+        <activity
+            android:name=".painel.InicioActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".painel.RelatoriosActivity"
+            android:exported="false"
+            android:parentActivityName=".painel.InicioActivity" />
+
+        <activity
+            android:name=".painel.AuditoriaActivity"
+            android:exported="false"
+            android:parentActivityName=".painel.InicioActivity" />
+
+        <activity
+            android:name=".painel.RegrasActivity"
+            android:exported="false"
+            android:parentActivityName=".conta.ContaActivity" />
+
+        <!-- ===== Chamados ===== -->
+        <activity
+            android:name=".chamado.ChamadosActivity"
+            android:exported="false"
+            android:parentActivityName=".painel.InicioActivity"
+            android:windowSoftInputMode="adjustPan" />
+
+        <activity
+            android:name=".chamado.NovoChamadoActivity"
+            android:exported="false"
+            android:parentActivityName=".chamado.ChamadosActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".chamado.ChamadoCriadoActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".chamado.ChamadoDetalheActivity"
+            android:exported="false"
+            android:parentActivityName=".chamado.ChamadosActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".chamado.AtenderChamadoActivity"
+            android:exported="false"
+            android:parentActivityName=".chamado.ChamadoDetalheActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- ===== Notificações ===== -->
+        <activity
+            android:name=".notificacao.NotificacoesActivity"
+            android:exported="false"
+            android:parentActivityName=".painel.InicioActivity" />
+
+        <!-- ===== Equipamentos ===== -->
+        <activity
+            android:name=".equipamento.EquipamentosActivity"
+            android:exported="false"
+            android:parentActivityName=".painel.InicioActivity"
+            android:windowSoftInputMode="adjustPan" />
+
+        <activity
+            android:name=".equipamento.EquipamentoFormActivity"
+            android:exported="false"
+            android:parentActivityName=".equipamento.EquipamentosActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".equipamento.EquipamentoDetalheActivity"
+            android:exported="false"
+            android:parentActivityName=".equipamento.EquipamentosActivity" />
+
+        <!-- ===== Usuários ===== -->
+        <activity
+            android:name=".usuario.UsuariosActivity"
+            android:exported="false"
+            android:parentActivityName=".painel.InicioActivity"
+            android:windowSoftInputMode="adjustPan" />
+
+        <activity
+            android:name=".usuario.UsuarioFormActivity"
+            android:exported="false"
+            android:parentActivityName=".usuario.UsuariosActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- ===== Base de conhecimento ===== -->
+        <activity
+            android:name=".base.BaseConhecimentoActivity"
+            android:exported="false"
+            android:parentActivityName=".painel.InicioActivity"
+            android:windowSoftInputMode="adjustPan" />
+
+        <activity
+            android:name=".base.ArtigoActivity"
+            android:exported="false"
+            android:parentActivityName=".base.BaseConhecimentoActivity" />
+
+        <activity
+            android:name=".base.ArtigoFormActivity"
+            android:exported="false"
+            android:parentActivityName=".base.BaseConhecimentoActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- ===== Conta ===== -->
+        <activity
+            android:name=".conta.ContaActivity"
+            android:exported="false"
+            android:parentActivityName=".painel.InicioActivity" />
+
+        <activity
+            android:name=".conta.PerfilActivity"
+            android:exported="false"
+            android:parentActivityName=".conta.ContaActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".conta.SegurancaActivity"
+            android:exported="false"
+            android:parentActivityName=".conta.ContaActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".conta.PreferenciasActivity"
+            android:exported="false"
+            android:parentActivityName=".conta.ContaActivity" />
+
+        <activity
+            android:name=".conta.PrivacidadeActivity"
+            android:exported="false"
+            android:parentActivityName=".conta.ContaActivity" />
+
+        <activity
+            android:name=".conta.ExportarDadosActivity"
+            android:exported="false"
+            android:parentActivityName=".conta.PrivacidadeActivity" />
+
+        <activity
+            android:name=".conta.ExcluirContaActivity"
+            android:exported="false"
+            android:parentActivityName=".conta.PrivacidadeActivity"
+            android:windowSoftInputMode="adjustResize" />
+    </application>
+
+</manifest>

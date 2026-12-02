@@ -1,0 +1,78 @@
+<resources>
+    <!-- Conta -->
+    <string name="conta_titulo">Minha conta</string>
+    <string name="conta_secao_conta">Conta</string>
+    <string name="conta_secao_sistema">Sistema</string>
+    <string name="conta_perfil">Meu perfil</string>
+    <string name="conta_perfil_sub">Nome, e-mail, telefone e departamento</string>
+    <string name="conta_seguranca">Segurança</string>
+    <string name="conta_seguranca_sub">Senha e sessões ativas</string>
+    <string name="conta_notificacoes">Notificações</string>
+    <string name="conta_notificacoes_sub">Escolha o que você quer receber</string>
+    <string name="conta_privacidade">Privacidade e dados</string>
+    <string name="conta_privacidade_sub">Termo de Uso, exportação e exclusão (LGPD)</string>
+    <string name="conta_regras">Regras de negócio</string>
+    <string name="conta_regras_sub">As 20 regras que o app aplica</string>
+    <string name="conta_sair">Sair</string>
+    <string name="conta_sair_sub">Encerrar a sessão neste aparelho</string>
+
+    <!-- Perfil (RF-004, RF-005) -->
+    <string name="perfil_titulo">Meu perfil</string>
+    <string name="perfil_intro">Mantenha seus dados atualizados para a TI conseguir falar com você.</string>
+    <string name="perfil_nome">Nome completo</string>
+    <string name="perfil_email">E-mail</string>
+    <string name="perfil_telefone">Telefone</string>
+    <string name="perfil_telefone_dica">(11) 99999-9999</string>
+    <string name="perfil_departamento">Departamento</string>
+    <string name="perfil_acesso">Perfil de acesso</string>
+    <string name="perfil_acesso_nota">O perfil de acesso só é alterado pelo administrador.</string>
+    <string name="perfil_salvar">Salvar alterações</string>
+
+    <!-- Segurança (RF-006 a RF-008) -->
+    <string name="seg_titulo">Segurança</string>
+    <string name="seg_senha_secao">Alterar senha</string>
+    <string name="seg_senha_atual">Senha atual</string>
+    <string name="seg_senha_nova">Nova senha</string>
+    <string name="seg_senha_nova_dica">Mínimo de 6 caracteres</string>
+    <string name="seg_senha_confirmar">Confirmar nova senha</string>
+    <string name="seg_senha_botao">Alterar senha</string>
+    <string name="seg_sessoes_secao">Sessões ativas</string>
+    <string name="seg_sessoes_texto">Aparelhos com acesso à sua conta agora. Ao encerrar uma sessão, ela deixa de funcionar na mesma hora.</string>
+    <string name="seg_encerrar">Encerrar</string>
+
+    <!-- Preferências (UC-11) -->
+    <string name="pref_titulo">Notificações</string>
+    <string name="pref_intro">Escolha quais avisos o Domine envia para você.</string>
+    <string name="pref_secao">Tipos de notificação</string>
+    <string name="pref_info">Notificações desativadas não são enviadas para você. Você pode reativá-las quando quiser.</string>
+
+    <!-- Privacidade (UC-03) -->
+    <string name="priv_titulo">Privacidade e dados</string>
+    <string name="priv_intro">Seus direitos como titular dos dados, conforme a LGPD (Lei 13.709/2018).</string>
+    <string name="priv_termo_titulo">Termo de Uso</string>
+    <string name="priv_ler_termo">Ler o termo</string>
+    <string name="priv_exportar_titulo">Exportar meus dados</string>
+    <string name="priv_exportar_texto">Baixe um arquivo JSON com seu perfil, chamados, comentários e notificações.</string>
+    <string name="priv_excluir_titulo">Excluir minha conta</string>
+    <string name="priv_excluir_texto">Seus dados pessoais são anonimizados e o histórico dos chamados é preservado.</string>
+
+    <!-- Exportar dados (RF-009) -->
+    <string name="exp_titulo">Exportar meus dados</string>
+    <string name="exp_intro">Este é o arquivo com os seus dados: perfil, chamados que você abriu, comentários e notificações. Você pode guardá-lo ou enviá-lo para outro serviço.</string>
+    <string name="exp_secao">Arquivo JSON</string>
+    <string name="exp_compartilhar">Compartilhar arquivo JSON</string>
+
+    <!-- Excluir conta (RN-016, RN-020) -->
+    <string name="exc_titulo">Excluir minha conta</string>
+    <string name="exc_aviso_titulo">Esta ação é definitiva</string>
+    <string name="exc_aviso_texto">Depois de excluída, a conta não pode ser recuperada.</string>
+    <string name="exc_secao">O que acontece</string>
+    <string name="exc_item1">Seu nome, e-mail, telefone e departamento são anonimizados.</string>
+    <string name="exc_item2">O histórico dos chamados é preservado, sem identificar você.</string>
+    <string name="exc_item3">Todas as suas sessões são encerradas na hora.</string>
+    <string name="exc_item4">Você não consegue mais entrar com este e-mail e esta senha.</string>
+    <string name="exc_confirmar">Entendo que a exclusão é definitiva</string>
+    <string name="exc_senha">Digite sua senha para confirmar</string>
+    <string name="exc_senha_dica">Sua senha atual</string>
+    <string name="exc_botao">Excluir minha conta</string>
+</resources>

@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cadastro (RF-015) e edição (RF-017) de equipamento -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".equipamento.EquipamentoFormActivity">
+
+    <include
+        android:id="@+id/topo"
+        layout="@layout/include_topo" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etPatrimonio"
+                android:text="@string/eq_campo_patrimonio" />
+
+            <EditText
+                android:id="@+id/etPatrimonio"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/eq_campo_patrimonio_dica"
+                android:inputType="textCapCharacters"
+                android:maxLength="20" />
+
+            <!-- RN-013: o número de patrimônio é único -->
+            <TextView
+                style="@style/Texto.Apoio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:drawableStart="@drawable/ic_info"
+                android:drawablePadding="6dp"
+                android:drawableTint="@color/texto_fraco"
+                android:gravity="center_vertical"
+                android:text="@string/eq_regra_patrimonio"
+                android:textSize="12sp" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="18dp"
+                android:text="@string/eq_campo_tipo" />
+
+            <TextView
+                android:id="@+id/tvTipo"
+                style="@style/Campo.Selecao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Notebook" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etMarca"
+                android:paddingTop="18dp"
+                android:text="@string/eq_campo_marca" />
+
+            <EditText
+                android:id="@+id/etMarca"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/eq_campo_marca_dica"
+                android:inputType="textCapWords"
+                android:maxLength="60" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etModelo"
+                android:paddingTop="18dp"
+                android:text="@string/eq_campo_modelo" />
+
+            <EditText
+                android:id="@+id/etModelo"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/eq_campo_modelo_dica"
+                android:inputType="textCapWords"
+                android:maxLength="80" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etSerie"
+                android:paddingTop="18dp"
+                android:text="@string/eq_campo_serie" />
+
+            <EditText
+                android:id="@+id/etSerie"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/eq_campo_serie_dica"
+                android:inputType="textCapCharacters"
+                android:maxLength="40" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etLocal"
+                android:paddingTop="18dp"
+                android:text="@string/eq_campo_local" />
+
+            <EditText
+                android:id="@+id/etLocal"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/eq_campo_local_dica"
+                android:inputType="textCapSentences"
+                android:maxLength="80" />
+
+            <!-- Status e responsável só no cadastro; depois mudam pelo detalhe -->
+            <LinearLayout
+                android:id="@+id/llSomenteCadastro"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Texto.Rotulo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="18dp"
+                    android:text="@string/eq_campo_status" />
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/cgStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:chipSpacingHorizontal="8dp" />
+
+                <TextView
+                    style="@style/Texto.Rotulo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="18dp"
+                    android:text="@string/eq_campo_responsavel" />
+
+                <TextView
+                    android:id="@+id/tvResponsavel"
+                    style="@style/Campo.Selecao"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    tools:text="Sem responsável" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etAquisicao"
+                android:paddingTop="18dp"
+                android:text="@string/eq_campo_aquisicao" />
+
+            <EditText
+                android:id="@+id/etAquisicao"
+                style="@style/Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/eq_campo_aquisicao_dica"
+                android:inputType="date"
+                android:maxLength="10" />
+
+            <TextView
+                style="@style/Texto.Rotulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/etObservacoes"
+                android:paddingTop="18dp"
+                android:text="@string/eq_campo_obs" />
+
+            <EditText
+                android:id="@+id/etObservacoes"
+                style="@style/Campo.Multilinha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/eq_campo_obs_dica"
+                android:inputType="textMultiLine|textCapSentences"
+                android:maxLength="500" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <View style="@style/Divisor" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btSalvar"
+        style="@style/Botao.Principal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="@string/eq_cadastrar"
+        app:icon="@drawable/ic_check" />
+</LinearLayout>

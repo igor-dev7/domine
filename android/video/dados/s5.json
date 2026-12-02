@@ -1,0 +1,46 @@
+{
+  "segmento": "s5",
+  "duracao": 72.97,
+  "marcas": [
+    {
+      "t": 0.76,
+      "tipo": "passo",
+      "texto": "Login como administrador",
+      "t_bruto": 0.0
+    },
+    {
+      "t": 4.14,
+      "tipo": "passo",
+      "texto": "Início › Equipamentos › Novo equipamento",
+      "t_bruto": 7.69
+    },
+    {
+      "t": 25.35,
+      "tipo": "regra",
+      "rn": "RN-013",
+      "texto": "O número de patrimônio do equipamento é único",
+      "nota": "PAT-0001 já pertence a outro equipamento",
+      "t_bruto": 54.64
+    },
+    {
+      "t": 28.11,
+      "tipo": "passo",
+      "texto": "Corrige para PAT-0021 e cadastra",
+      "t_bruto": 57.4
+    },
+    {
+      "t": 45.57,
+      "tipo": "passo",
+      "texto": "Abre o HP EliteDesk 800 (responsável: Carlos)",
+      "t_bruto": 95.94
+    },
+    {
+      "t": 64.13,
+      "tipo": "regra",
+      "rn": "RN-012",
+      "texto": "Dar baixa em equipamento remove o responsável e define o status como Baixado",
+      "nota": "Dar baixa remove o responsável e marca Baixado",
+      "t_bruto": 135.88
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<resources>
+    <!-- Relatórios -->
+    <string name="rel_titulo">Relatórios</string>
+    <string name="rel_intro">Indicadores consolidados do atendimento no período escolhido.</string>
+    <string name="rel_exportar">Exportar relatório em CSV</string>
+    <string name="rel_tempo_medio">Tempo médio de resolução</string>
+    <string name="rel_taxa">Taxa de resolução</string>
+    <string name="rel_sla">SLA cumprido</string>
+    <string name="rel_satisfacao">Satisfação</string>
+    <string name="rel_por_prioridade">Chamados por prioridade</string>
+    <string name="rel_por_dia">Chamados por dia da semana</string>
+    <string name="rel_por_categoria">Chamados por categoria</string>
+    <string name="rel_sem_dados">Sem chamados no período.</string>
+
+    <!-- Auditoria -->
+    <string name="aud_titulo">Auditoria</string>
+    <string name="aud_intro">Trilha de eventos do sistema: logins, criações, alterações, exclusões e alertas de segurança.</string>
+    <string name="aud_vazio">Nenhum evento desse tipo.</string>
+
+    <!-- Regras de negócio -->
+    <string name="regras_titulo">Regras de negócio</string>
+    <string name="regras_intro">As 20 regras de negócio do charter do Domine e a tela do app em que cada uma é aplicada.</string>
+</resources>

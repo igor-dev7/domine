@@ -1,0 +1,54 @@
+{
+  "segmento": "s4",
+  "duracao": 27.83,
+  "marcas": [
+    {
+      "t": 0.76,
+      "tipo": "passo",
+      "texto": "Login como Marina: o sino mostra as novidades",
+      "t_bruto": 0.0
+    },
+    {
+      "t": 6.43,
+      "tipo": "regra",
+      "rn": "RN-006",
+      "texto": "Ao resolver o chamado, o sistema notifica o solicitante",
+      "nota": "Aviso de chamado resolvido",
+      "t_bruto": 13.09
+    },
+    {
+      "t": 8.44,
+      "tipo": "regra",
+      "rn": "RN-005",
+      "texto": "Ao adicionar comentário, o sistema notifica os envolvidos no chamado",
+      "nota": "Aviso do comentário do técnico",
+      "t_bruto": 15.1
+    },
+    {
+      "t": 10.44,
+      "tipo": "passo",
+      "texto": "Toca na notificação › abre o chamado",
+      "t_bruto": 17.1
+    },
+    {
+      "t": 14.48,
+      "tipo": "passo",
+      "texto": "Avalia o atendimento com 5 estrelas",
+      "t_bruto": 24.0
+    },
+    {
+      "t": 17.64,
+      "tipo": "passo",
+      "texto": "Notificações › Preferências de notificação",
+      "t_bruto": 29.53
+    },
+    {
+      "t": 21.05,
+      "tipo": "regra",
+      "rn": "RN-007",
+      "texto": "O sistema só envia notificação se o tipo estiver ativo nas preferências",
+      "nota": "Desligar “Novos comentários”: esse tipo deixa de ser enviado",
+      "t_bruto": 37.08
+    }
+  ]
+}

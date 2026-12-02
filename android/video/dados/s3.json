@@ -1,0 +1,86 @@
+{
+  "segmento": "s3",
+  "duracao": 47.03,
+  "marcas": [
+    {
+      "t": 0.76,
+      "tipo": "passo",
+      "texto": "Login como administrador",
+      "t_bruto": 0.0
+    },
+    {
+      "t": 4.22,
+      "tipo": "regra",
+      "rn": "RN-008",
+      "texto": "Chamados críticos sem atendimento podem gerar alerta de SLA",
+      "nota": "Painel alerta o chamado crítico #5 sem atendimento",
+      "t_bruto": 7.75
+    },
+    {
+      "t": 10.22,
+      "tipo": "passo",
+      "texto": "Sino › Notificações",
+      "t_bruto": 18.11
+    },
+    {
+      "t": 12.97,
+      "tipo": "regra",
+      "rn": "RN-003",
+      "texto": "Ao abrir um chamado, o sistema notifica o Administrador",
+      "nota": "O chamado #9 da Marina chegou como notificação",
+      "t_bruto": 22.19
+    },
+    {
+      "t": 18.16,
+      "tipo": "passo",
+      "texto": "Chamado #9 › Atender",
+      "t_bruto": 30.2
+    },
+    {
+      "t": 21.49,
+      "tipo": "regra",
+      "rn": "RN-004",
+      "texto": "Ao atribuir técnico, o sistema notifica o técnico designado",
+      "nota": "Atribuir o técnico Rafael Lima",
+      "t_bruto": 37.51
+    },
+    {
+      "t": 28.13,
+      "tipo": "regra",
+      "rn": "RN-005",
+      "texto": "Ao adicionar comentário, o sistema notifica os envolvidos no chamado",
+      "nota": "A atualização vira comentário e avisa a solicitante",
+      "t_bruto": 48.06
+    },
+    {
+      "t": 33.37,
+      "tipo": "regra",
+      "rn": "RN-017",
+      "texto": "Todo evento relevante gera registro no histórico do chamado",
+      "nota": "Técnico, status e comentário registrados no histórico",
+      "t_bruto": 54.74
+    },
+    {
+      "t": 37.56,
+      "tipo": "passo",
+      "texto": "Resolver › Confirmar",
+      "t_bruto": 59.14
+    },
+    {
+      "t": 41.21,
+      "tipo": "regra",
+      "rn": "RN-011",
+      "texto": "Ao resolver um chamado, o sistema registra a data e a hora da resolução",
+      "nota": "Data e hora exatas da resolução registradas",
+      "t_bruto": 65.77
+    },
+    {
+      "t": 43.59,
+      "tipo": "regra",
+      "rn": "RN-006",
+      "texto": "Ao resolver o chamado, o sistema notifica o solicitante",
+      "nota": "A solicitante é notificada da resolução",
+      "t_bruto": 68.18
+    }
+  ]
+}

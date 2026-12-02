@@ -1,0 +1,11 @@
+{
+  "name": "domine-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gerar": "python3 gerar_video.py",
+    "lint": "npx --yes hyperframes@0.9.104 lint",
+    "preview": "npx --yes hyperframes@0.9.104 preview",
+    "render": "npx --yes hyperframes@0.9.104 render --quality high --output renders/domine-android.mp4"
+  }
+}

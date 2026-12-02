@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Barra de navegação (Android 12+): véu translúcido sobre o fundo desfocado da VidroView -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:angle="270" android:startColor="#8C1D2027" android:endColor="#A6111318" />
+            <corners android:radius="34dp" />
+        </shape>
+    </item>
+    <!-- reflexo leve na metade de cima -->
+    <item android:bottom="33dp">
+        <shape android:shape="rectangle">
+            <gradient android:angle="270" android:startColor="#12FFFFFF" android:endColor="#00FFFFFF" />
+            <corners android:topLeftRadius="34dp" android:topRightRadius="34dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <stroke android:width="1dp" android:color="#29FFFFFF" />
+            <corners android:radius="34dp" />
+        </shape>
+    </item>
+</layer-list>

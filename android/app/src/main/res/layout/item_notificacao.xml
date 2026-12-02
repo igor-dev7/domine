@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Uma notificação: ícone do tipo, título, mensagem e ponto de não lida -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Cartao.Toque"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:orientation="horizontal"
+    android:paddingStart="14dp"
+    android:paddingEnd="14dp">
+
+    <ImageView
+        android:id="@+id/ivIcone"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/bg_bolha_icone"
+        android:importantForAccessibility="no"
+        android:padding="10dp"
+        app:tint="@color/azul_texto"
+        tools:src="@drawable/ic_chamado" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTitulo"
+            style="@style/Texto.Item"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            tools:text="Novo chamado #5" />
+
+        <TextView
+            android:id="@+id/tvMensagem"
+            style="@style/Texto.Apoio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            tools:text="João Pereira abriu: Servidor de arquivos fora do ar" />
+
+        <TextView
+            android:id="@+id/tvQuando"
+            style="@style/Texto.Apoio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textSize="12sp"
+            tools:text="há 5 h · Novos chamados" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvNaoLida"
+        style="@style/Texto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:drawableStart="@drawable/bg_ponto"
+        android:drawablePadding="5dp"
+        android:fontFamily="@font/inter_semibold"
+        android:gravity="center_vertical"
+        android:text="@string/notif_nova"
+        android:textColor="@color/azul_texto"
+        android:textSize="11sp" />
+</LinearLayout>

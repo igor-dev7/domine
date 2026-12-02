@@ -1,0 +1,20 @@
+{
+  "segmento": "s6",
+  "duracao": 15.3,
+  "marcas": [
+    {
+      "t": 0.75,
+      "tipo": "passo",
+      "texto": "Início › Usuários › a própria conta",
+      "t_bruto": 0.0
+    },
+    {
+      "t": 7.15,
+      "tipo": "regra",
+      "rn": "RN-015",
+      "texto": "Um Administrador não pode desativar a própria conta",
+      "nota": "Tentar desativar a própria conta é bloqueado",
+      "t_bruto": 14.31
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "segmento": "s1",
+  "duracao": 46.17,
+  "marcas": [
+    {
+      "t": 0.78,
+      "tipo": "passo",
+      "texto": "O app abre na marca e segue para o login",
+      "t_bruto": 0.03
+    },
+    {
+      "t": 4.11,
+      "tipo": "passo",
+      "texto": "Login › Criar conta",
+      "t_bruto": 6.01
+    },
+    {
+      "t": 7.03,
+      "tipo": "passo",
+      "texto": "Preenche os dados do novo usuário",
+      "t_bruto": 11.24
+    },
+    {
+      "t": 18.27,
+      "tipo": "regra",
+      "rn": "RN-001",
+      "texto": "O cadastro só se conclui após o aceite explícito do Termo de Uso",
+      "nota": "Sem o aceite, o cadastro é recusado",
+      "t_bruto": 31.73
+    },
+    {
+      "t": 21.02,
+      "tipo": "passo",
+      "texto": "Ler o Termo de Uso › Aceitar termo",
+      "t_bruto": 34.48
+    },
+    {
+      "t": 27.3,
+      "tipo": "regra",
+      "rn": "RN-014",
+      "texto": "O e-mail do usuário é único",
+      "nota": "O e-mail marina@domine.com.br já existe",
+      "t_bruto": 48.29
+    },
+    {
+      "t": 30.05,
+      "tipo": "passo",
+      "texto": "Corrige o e-mail e cria a conta",
+      "t_bruto": 51.04
+    },
+    {
+      "t": 35.78,
+      "tipo": "regra",
+      "rn": "RN-002",
+      "texto": "O sistema registra a data e a hora exatas do aceite do Termo de Uso",
+      "nota": "Conta criada com a data e a hora do aceite",
+      "t_bruto": 60.91
+    },
+    {
+      "t": 38.79,
+      "tipo": "passo",
+      "texto": "Avatar › Minha conta › Privacidade e dados",
+      "t_bruto": 63.92
+    },
+    {
+      "t": 42.68,
+      "tipo": "regra",
+      "rn": "RN-002",
+      "texto": "O sistema registra a data e a hora exatas do aceite do Termo de Uso",
+      "nota": "Aceite guardado com dia, hora e segundos",
+      "t_bruto": 73.05
+    }
+  ]
+}

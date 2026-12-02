@@ -1,0 +1,74 @@
+{
+  "segmento": "s2",
+  "duracao": 44.63,
+  "marcas": [
+    {
+      "t": 0.76,
+      "tipo": "passo",
+      "texto": "Login como usuária comum (Marina)",
+      "t_bruto": 0.0
+    },
+    {
+      "t": 4.29,
+      "tipo": "passo",
+      "texto": "Início › Meus equipamentos",
+      "t_bruto": 8.42
+    },
+    {
+      "t": 10.29,
+      "tipo": "passo",
+      "texto": "Abrir chamado direto do notebook PAT-0001",
+      "t_bruto": 22.48
+    },
+    {
+      "t": 15.33,
+      "tipo": "passo",
+      "texto": "O app sugere artigos da base enquanto digita",
+      "t_bruto": 32.48
+    },
+    {
+      "t": 23.34,
+      "tipo": "regra",
+      "rn": "RN-003",
+      "texto": "Ao abrir um chamado, o sistema notifica o Administrador",
+      "nota": "Ao enviar, os administradores são notificados",
+      "t_bruto": 48.94
+    },
+    {
+      "t": 27.17,
+      "tipo": "passo",
+      "texto": "Acompanhar chamado",
+      "t_bruto": 53.81
+    },
+    {
+      "t": 30.64,
+      "tipo": "regra",
+      "rn": "RN-010",
+      "texto": "Apenas o Administrador altera status, atribui técnico e gerencia recursos",
+      "nota": "O usuário comum acompanha, mas não altera status nem técnico",
+      "t_bruto": 59.76
+    },
+    {
+      "t": 34.5,
+      "tipo": "regra",
+      "rn": "RN-017",
+      "texto": "Todo evento relevante gera registro no histórico do chamado",
+      "nota": "A criação já aparece no histórico do chamado",
+      "t_bruto": 64.18
+    },
+    {
+      "t": 38.89,
+      "tipo": "passo",
+      "texto": "Início › Meus chamados",
+      "t_bruto": 68.85
+    },
+    {
+      "t": 41.24,
+      "tipo": "regra",
+      "rn": "RN-009",
+      "texto": "O Usuário Comum só visualiza e acessa os próprios chamados",
+      "nota": "A lista mostra só os chamados abertos pela Marina",
+      "t_bruto": 73.11
+    }
+  ]
+}
