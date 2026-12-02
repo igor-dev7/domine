@@ -3,6 +3,11 @@ name: Build & Deploy
 on:
   push:
     branches: [main]
+    # Documentação não muda a imagem: não dispara build nem deploy.
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      - '.github/ISSUE_TEMPLATE/**'
   workflow_dispatch:
 
 concurrency:

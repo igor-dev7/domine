@@ -1,0 +1,28 @@
+name: Bug
+description: Algo não funciona como deveria
+labels: [bug]
+body:
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu
+      description: Descreva o problema e o que você esperava que acontecesse.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como reproduzir
+      placeholder: |
+        1. Entrar como admin@domine.com.br
+        2. Abrir Chamados
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: parte
+    attributes:
+      label: Onde
+      options: [Frontend, Backend / API, Banco de dados, Docker / deploy, App Android]
+    validations:
+      required: true
