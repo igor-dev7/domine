@@ -111,8 +111,8 @@ Os arquivos `docs/handoff-sprint-*.md` são os registros de cada sprint, mantido
 
 ## App Android
 
-Existe também uma versão Android nativa (Kotlin, XML + ViewBinding, Material 3) na branch
-[`feat/app-android`](https://github.com/igor-dev7/domine/tree/feat/app-android), com as mesmas
+Existe também uma versão Android nativa (Kotlin, XML + ViewBinding, Material 3) no repositório
+[`igor-dev7/domine-android`](https://github.com/igor-dev7/domine-android), com as mesmas
 telas e as 20 regras de negócio do projeto, rodando offline com os dados de demonstração.
 
 ## Estrutura
